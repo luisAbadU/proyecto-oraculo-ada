@@ -110,6 +110,6 @@ def correr_individual(regla):
     return mostrar(f"Backtracking con temperatura · regla {regla}", c, t0)
 
 # ─────────── EJECUCIÓN: una regla a la vez (descomenta la que toque) ───────────
-correr_individual(1)
+correr_individual(1) # solo alcance a la ejecucion de este, la imagen esta 
 # correr_individual(2)
 # correr_individual(3)
