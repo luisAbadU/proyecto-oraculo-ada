@@ -1,7 +1,5 @@
 # ═════════════════════════════════════════════════════════════════════
 #  SUSTENTACIÓN · Luis Miguel Abad Hernández · Proyecto Oráculo
-#  Pegar en una celda NUEVA del notebook proyecto_oraculo.ipynb,
-#  DESPUÉS de correr las celdas que crean `oraculo` y `busqueda`.
 # ═════════════════════════════════════════════════════════════════════
 import math, random, time
 
@@ -32,6 +30,7 @@ def acc(config, m=None):
     inst = INST if m is None else INST[:m]
     cfg = dict(config); cfg.setdefault("temperatura", 0.0)   # el oráculo exige temperatura
     return oraculo.evaluar(cfg, inst, semilla=SEMILLA).precision
+
 
 def mostrar(nombre, cfg, t0):
     p = acc(cfg)                        # precisión FINAL sobre las 100
